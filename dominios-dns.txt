@@ -1,0 +1,4 @@
+# Tus dominios para la pestaña DNS Ulica. Se lee al vuelo, no hace falta compilar.
+# Formato:  dominio | tipo | motivo      (tipo: cheat, licencia o anticheat)
+# Incluye los subdominios. Quita la almohadilla del ejemplo y cámbialo:
+# ejemplo.com | cheat | Web del cheat X

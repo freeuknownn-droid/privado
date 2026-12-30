@@ -1,0 +1,4 @@
+LOLDrivers, https://www.loldrivers.io/api/drivers.json
+SHA256 del JSON fuente: 8D6725924A83D8CE352B393B968BC6B38757E5473D20821F0F0327F2BF028812
+Derivado para Ulica v15: solo SHA-256 y categoría de entradas verificadas. 2213 hashes únicos.
+Licencia Apache 2.0, ver loldrivers-license.txt.
